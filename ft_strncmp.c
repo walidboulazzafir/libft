@@ -6,9 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 19:40:02 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/13 19:46:32 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 09:41:47 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include <stddef.h>
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
