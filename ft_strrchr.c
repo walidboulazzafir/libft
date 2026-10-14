@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_strrchr.c                                       :+:      :+:    :+:   */
+/*   ft_strrch.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 18:55:33 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 18:48:58 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 09:41:34 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,19 +15,19 @@
 char	*ft_strrchr(const char *s, int c)
 {
 	int		i;
-	char	*cc;
+	char   *c2;
+	char	cc;
 
-	cc = NULL;
+	c2 = NULL;
+	cc = (char)c;
 	i = 0;
-	if(s[i] == '\0')
-		return(NULL);
 	while (s[i] != '\0')
 	{
-		if (s[i] == c)
-			cc = (char *)&s[i];
+		if (s[i] == cc)
+			c2 = (char *)&s[i];
 		i++;
 	}
-	if (c == '\0')
+	if (cc == '\0')
 		return ((char *)&s[i]);
-	return (cc);
+	return (c2);
 }
