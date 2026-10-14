@@ -6,13 +6,15 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 18:19:05 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/13 18:39:17 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 17:40:46 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
-		c -= 32;
-	return (1);
+		c += 32;
+	return (c);
 }

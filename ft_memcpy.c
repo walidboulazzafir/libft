@@ -6,11 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 19:59:43 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 09:14:33 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:19:59 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memcpy(void *dest, const void *src, size_t n)
 {

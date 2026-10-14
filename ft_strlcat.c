@@ -6,11 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 17:26:54 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/13 16:59:53 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:21:36 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 size_t	ft_strlcat(char *dst, const char *src, size_t size)
 {

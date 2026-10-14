@@ -6,9 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 12:33:12 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/12 14:14:32 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:18:08 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isalpha(int c)
 {

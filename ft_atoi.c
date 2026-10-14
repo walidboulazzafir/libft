@@ -6,9 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 11:21:18 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 11:38:37 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:17:31 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_atoi(const char *nptr)
 {

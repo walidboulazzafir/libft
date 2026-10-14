@@ -6,11 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 09:43:23 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 10:14:38 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:19:44 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 int	memcmp(const void *s1, const void *s2, size_t n)
 {

@@ -6,12 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 12:21:07 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/12 14:14:34 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:17:55 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_isalpha(int c);
-int	ft_isdigit(int c);
+#include "libft.h"
 
 int	ft_isalnum(int c)
 {

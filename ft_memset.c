@@ -6,11 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 14:31:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 09:04:18 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:21:13 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*ft_memset(void *s, int c, size_t n)
 {

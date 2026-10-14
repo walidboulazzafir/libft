@@ -6,12 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 12:15:32 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 13:07:50 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:17:44 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
-#include <stdint.h>
+#include "libft.h"
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {

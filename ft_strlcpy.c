@@ -6,13 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 16:10:20 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/13 16:26:24 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:21:41 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-
-size_t	ft_strlen(const char *s);
+#include "libft.h"
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {

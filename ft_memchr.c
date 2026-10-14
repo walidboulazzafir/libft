@@ -6,11 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 19:47:02 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 09:41:12 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:19:34 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 void	*memchr(const void *s, int c, size_t n)
 {

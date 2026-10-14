@@ -6,11 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 10:51:34 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 11:21:01 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:21:52 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 char	*strnstr(const char *big, const char *little, size_t len)
 {

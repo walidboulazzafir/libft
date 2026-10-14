@@ -6,11 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 18:20:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/13 18:52:26 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:21:20 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
+#include "libft.h"
 
 char	*ft_strchr(const char *s, int c)
 {

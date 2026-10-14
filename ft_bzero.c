@@ -6,14 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 16:00:55 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/13 12:21:59 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/14 16:51:29 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stddef.h>
-#include <stdio.h>
-
-void	*ft_memset(void *s, int c, size_t n);
+#include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {
