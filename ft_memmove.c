@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 20:28:43 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 16:20:59 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/15 20:20:55 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,8 +25,8 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	{
 		while (n > 0)
 		{
-			d[n - 1] = s[n - 1];
 			n--;
+			d[n] = s[n];
 		}
 	}
 	else

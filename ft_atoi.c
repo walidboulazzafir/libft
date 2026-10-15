@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 11:21:18 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 16:17:31 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/15 19:02:02 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,7 +29,7 @@ int	ft_atoi(const char *nptr)
 			sing = -1;
 		i++;
 	}
-	while (nptr[i] >= '0' && nptr[i] <= '9')
+	while (ft_isdigit(nptr[i]))
 	{
 		res = res * 10 + (nptr[i] - '0');
 		i++;
