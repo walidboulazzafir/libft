@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 12:15:32 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/15 12:32:34 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/16 11:15:01 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,16 +17,12 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	unsigned char	*mem;
 	size_t			i;
 
-	if (size != 0 && nmemb > SIZE_MAX / size)
+	if (size != 0 && nmemb > (size_t)- 1 / size)
 		return (NULL);
 	mem = malloc(nmemb * size);
 	if (!mem)
 		return (NULL);
-	i = 0;
-	while (i < nmemb * size)
-	{
-		mem[i] = 0;
-		i++;
-	}
+	i = nmemb * size;
+	ft_bzero(mem, i);
 	return (mem);
 }

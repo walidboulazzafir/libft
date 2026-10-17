@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 16:13:12 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/14 17:27:44 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/16 11:28:26 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,6 @@
 # define LIBFT_H
 
 # include <stdlib.h>
-# include <stdint.h>
 # include <stddef.h>
 
 int		ft_atoi(const char *nptr);
