@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 13:00:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/17 13:21:34 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/20 17:55:32 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,25 +18,15 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	char	*n_string;
 	size_t	slen1;
 	size_t	slen2;
-	size_t	i;
 
+	if (!s1 || !s2)
+		return (NULL);
 	slen1 = ft_strlen(s1);
 	slen2 = ft_strlen(s2);
 	n_string = malloc(slen1 + slen2 + 1);
 	if (!n_string)
 		return (NULL);
-	i = 0;
-	while (s1[i])
-	{
-		n_string[i] = s1[i];
-		i++;
-	}
-	i = 0;
-	while (s2[i])
-	{
-		n_string[slen1 + i] = s2[i];
-		i++;
-	}
-	n_string[slen1 + i] = '\0';
+	ft_strlcpy(n_string, s1, slen1 + 1);
+	ft_strlcpy(n_string + slen1, s2, slen2 + 1);
 	return (n_string);
 }

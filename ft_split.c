@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 14:28:52 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 14:29:05 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/20 17:57:30 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,17 +41,21 @@ int	count_word(const char *s, char c)
 char	**is_fail(char **newtab, int j)
 {
 	while (j > 0)
-		free(newtab[--j]);
+	{
+		j--;
+		free(newtab[j]);
+	}
 	free(newtab);
 	return (NULL);
 }
 
-int	fill_words(char **newtab, char const *s, char c)
+int	fill_words(char **newtab, char const *s, char c, int *count)
 {
 	int	i;
 	int	j;
 	int	start;
 
+	*count = 0;
 	i = 0;
 	j = 0;
 	while (s[i])
@@ -67,6 +71,7 @@ int	fill_words(char **newtab, char const *s, char c)
 			if (!newtab[j])
 				return (0);
 			j++;
+			(*count)++;
 		}
 	}
 	newtab[j] = NULL;
@@ -77,12 +82,16 @@ char	**ft_split(char const *s, char c)
 {
 	char	**newtab;
 	int		words;
+	int		allocted;
 
+	if (!s)
+		return (NULL);
 	words = count_word(s, c);
+	allocted = 0;
 	newtab = malloc((words + 1) * sizeof(char *));
 	if (!newtab)
 		return (NULL);
-	if (!fill_words(newtab, s, c))
-		return (is_fail(newtab, words));
+	if (!fill_words(newtab, s, c, &allocted))
+		return (is_fail(newtab, allocted));
 	return (newtab);
 }
