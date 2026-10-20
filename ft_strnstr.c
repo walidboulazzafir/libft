@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 10:51:34 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/15 09:05:53 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/20 16:26:58 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,10 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 
 	if (little[0] == '\0')
 		return ((char *)big);
+	if (len == 0)
+		return (NULL);
 	i = 0;
-	while (big[i] && i < len)
+	while (i < len && big[i])
 	{
 		j = 0;
 		while (i + j < len && big[i + j] == little[j])
