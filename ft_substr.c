@@ -6,47 +6,37 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 09:17:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/17 10:49:02 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/20 10:40:20 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <stdlib.h>
 #include "libft.h"
-#include <stdio.h>
 
-char *ft_substr(char const *s, unsigned int start,size_t len)
+char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
-    char *substr;
-    size_t i;
-    size_t slen;
-    
-    slen = ft_strlen(s);
-    i = 0 ;
-    if(s == NULL||start > slen)
-    {
-        return(NULL);
-    }
-    else{
-        if((start + len < slen)){
-        substr = malloc(len + 1);
-        }else{
-        substr = malloc(slen - start + 1);
-        }
-        if(!substr)
-            return NULL;
-        while(i < len)
-        {
-            substr[i] = s[start + i];
-            i++;
-        }
-    }
-    return(substr);
-}
+	char	*substr;
+	size_t	i;
+	size_t	slen;
+	size_t	remainchr;
 
-int main(void)
-{
-    char str[30] = "walid";
-    char *s2 = ft_substr(str,20,5);
-
-    printf("%s \n",s2);
+	if (s == NULL)
+		return (NULL);
+	slen = ft_strlen(s);
+	if (start > slen)
+		return (ft_strdup(""));
+	remainchr = slen - start;
+	i = 0;
+	if (remainchr < len)
+		substr = malloc(remainchr + 1);
+	else
+		substr = malloc(len + 1);
+	if (!substr)
+		return (NULL);
+	while (i < len && s[start + i] != '\0')
+	{
+		substr[i] = s[start + i];
+		i++;
+	}
+	substr[i] = '\0';
+	return (substr);
 }
