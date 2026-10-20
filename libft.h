@@ -5,16 +5,17 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/10/14 16:13:12 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 19:19:44 by wboulazz         ###   ########.fr       */
+/*   Created: 2026/10/20 19:39:57 by wboulazz          #+#    #+#             */
+/*   Updated: 2026/10/20 19:39:59 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <stdlib.h>
 # include <stddef.h>
+# include <stdlib.h>
 
 int		ft_atoi(const char *nptr);
 int		ft_isalnum(int c);
@@ -35,8 +36,8 @@ char	*ft_strrchr(const char *s, int c);
 char	*ft_strdup(const char *s);
 char	*ft_strnstr(const char *big, const char *little, size_t len);
 char	*ft_substr(char const *s, unsigned int start, size_t len);
-char    **ft_split(char const *s, char c);
-char    *ft_itoa(int n);
+char	**ft_split(char const *s, char c);
+char	*ft_itoa(int n);
 
 void	*ft_calloc(size_t nmemb, size_t size);
 void	*ft_memchr(const void *s, int c, size_t n);
