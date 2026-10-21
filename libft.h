@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 19:39:57 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/21 10:10:26 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/21 16:18:27 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,13 @@
 
 # include <stddef.h>
 # include <stdlib.h>
-#include <unistd.h>
+# include <unistd.h>
+
+typedef struct s_list
+{
+	void 	*content;
+	struct	s_list *next;
+} t_list;
 
 int		ft_atoi(const char *nptr);
 int		ft_isalnum(int c);
@@ -33,8 +39,8 @@ void	*ft_memset(void *s, int c, size_t n);
 void    ft_striteri(char *s, void (*f)(unsigned int, char*));
 void    ft_putstr_fd(char *s, int fd);
 void	ft_putchar_fd(char c, int fd);
-void    ft_putendl_fd(char *s, int fd);
-void    ft_putnbr_fd(int n, int fd);
+void	ft_putendl_fd(char *s, int fd);
+void	ft_putnbr_fd(int n, int fd);
 
 char	*ft_strchr(const char *s, int c);
 char	*ft_strrchr(const char *s, int c);
@@ -53,5 +59,6 @@ void	*ft_memmove(void *dest, const void *src, size_t n);
 size_t	ft_strlen(const char *s);
 size_t	ft_strlcat(char *dst, const char *src, size_t size);
 size_t	ft_strlcpy(char *dst, const char *src, size_t size);
+t_list	*ft_lstnew(void *content);
 
 #endif

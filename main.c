@@ -1,16 +1,22 @@
-#include "libft.h"
-#include <stdio.h>
+// #include "libft.h"
+// #include <stdio.h>
 
-void test_function(unsigned int i, char *c)
-{
-    (void)i;
-    if (*c >= 'a' && *c <= 'z')
-    *c = *c - 32;
-}
-int main(void)
-{
-    char test[] = "hello world";
-    ft_striteri(test, test_function);
-    printf("Result: %s\n", test);
-    return (0);
-}
+// int main(void)
+// {
+//     int number = 42;
+//     t_list *node;
+
+//     node = ft_lstnew(&number);
+
+//     if (!node)
+//         return (1);
+
+//     printf("%d \n",*(int *)node->content);
+
+//     if(node->next == NULL)
+//         printf("%s","yes \n");
+
+//     free(node);
+
+//     return (0);
+// }
