@@ -1,22 +1,30 @@
-// #include "libft.h"
-// #include <stdio.h>
+#include "libft.h"
+#include <stdio.h>
 
-// int main(void)
-// {
-//     int number = 42;
-//     t_list *node;
+int main(void)
+{
+    t_list *root;
+    int v = 11;
+    int v2 = 12;
+    int v3 = 13;
+    int *p = &v;
+    int *p2 = &v2;
+    int *p3 = &v3;
 
-//     node = ft_lstnew(&number);
+    root = malloc(sizeof(t_list));
+    root->next = malloc(sizeof(t_list));
+    root->next->next = malloc(sizeof(t_list));
 
-//     if (!node)
-//         return (1);
+    root->content = p;
+    root->next->content = p2;
+    root->next->next->content = p3;
 
-//     printf("%d \n",*(int *)node->content);
-
-//     if(node->next == NULL)
-//         printf("%s","yes \n");
-
-//     free(node);
-
-//     return (0);
-// }
+    printf("%d \n",ft_lstsize(root));
+    while (root != NULL)
+    {
+        printf("%d - ",*(int *)root->content);
+        root = root->next;
+    }
+    printf("NULL \n");
+    return (0);
+}
