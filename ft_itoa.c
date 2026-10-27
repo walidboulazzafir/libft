@@ -6,13 +6,13 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 18:11:13 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 19:32:34 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/27 12:21:19 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	len_nbr(int n)
+static int	len_nbr(int n)
 {
 	int		len;
 	long	nb;
@@ -34,7 +34,7 @@ int	len_nbr(int n)
 	return (len);
 }
 
-char	*zero_itoa(void)
+static char	*zero_itoa(void)
 {
 	char	*number;
 

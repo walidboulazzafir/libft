@@ -6,18 +6,18 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 14:28:52 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 17:57:30 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/27 09:13:39 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	issep(char s, char c)
+static int	issep(char s, char c)
 {
 	return (s == c);
 }
 
-int	count_word(const char *s, char c)
+static int	count_word(const char *s, char c)
 {
 	int	i;
 	int	words;
@@ -38,7 +38,7 @@ int	count_word(const char *s, char c)
 	return (words);
 }
 
-char	**is_fail(char **newtab, int j)
+static char	**is_fail(char **newtab, int j)
 {
 	while (j > 0)
 	{
@@ -49,7 +49,7 @@ char	**is_fail(char **newtab, int j)
 	return (NULL);
 }
 
-int	fill_words(char **newtab, char const *s, char c, int *count)
+static int	fill_words(char **newtab, char const *s, char c, int *count)
 {
 	int	i;
 	int	j;

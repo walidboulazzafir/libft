@@ -6,12 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 13:00:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 17:55:32 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/10/27 12:22:02 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {
