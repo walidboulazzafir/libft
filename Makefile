@@ -6,7 +6,7 @@
 #    By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/27 12:26:01 by wboulazz          #+#    #+#              #
-#    Updated: 2026/10/28 12:05:09 by wboulazz         ###   ########.fr        #
+#    Updated: 2026/10/29 09:46:14 by wboulazz         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -48,4 +48,3 @@ fclean: clean
 re: fclean all
 
 .PHONY: all clean fclean re
-.DEFAULT_GOAL := all
