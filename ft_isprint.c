@@ -6,9 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 14:19:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/30 19:46:59 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/02 19:07:43 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isprint(int c)
 {
