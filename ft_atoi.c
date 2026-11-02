@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 11:21:18 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/27 12:36:14 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/01 17:34:57 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int	i;
-	int	res;
-	int	sing;
+	int		i;
+	long	res;
+	int		sing;
 
 	i = 0;
 	res = 0;

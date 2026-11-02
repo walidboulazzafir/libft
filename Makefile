@@ -6,15 +6,13 @@
 #    By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/27 12:26:01 by wboulazz          #+#    #+#              #
-#    Updated: 2026/10/29 09:46:14 by wboulazz         ###   ########.fr        #
+#    Updated: 2026/11/02 12:20:52 by wboulazz         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = libft.a
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
-AR = ar
-ARFLAGS = rcs
 
 SRCS = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c \
         ft_isprint.c ft_strlen.c ft_memset.c ft_bzero.c \
@@ -34,7 +32,7 @@ OBJS = $(SRCS:.c=.o)
 all: $(NAME)
 
 $(NAME): $(OBJS)
-	$(AR) $(ARFLAGS) $(NAME) $(OBJS)
+	ar rcs $(NAME) $(OBJS)
 
 %.o: %.c
 	$(CC) $(CFLAGS) -c $< -o $@
