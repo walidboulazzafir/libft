@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 18:11:13 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/27 12:21:19 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/03 09:53:48 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,14 +53,12 @@ char	*ft_itoa(int n)
 	long	len;
 
 	nb = n;
+	if (nb == 0)
+		return (zero_itoa());
 	len = len_nbr(nb);
 	number = malloc(len + 1);
 	if (!number)
 		return (NULL);
-	if (nb == 0)
-	{
-		return (zero_itoa());
-	}
 	if (nb < 0)
 	{
 		nb *= -1;

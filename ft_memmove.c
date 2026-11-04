@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 20:28:43 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/15 20:20:55 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:24:20 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,6 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 
 	d = (unsigned char *)dest;
 	s = (const unsigned char *)src;
-	if (n == 0 || dest == src)
-		return (dest);
 	if (d > s)
 	{
 		while (n > 0)

@@ -52,7 +52,7 @@ To use Libft in your own C project, include the header:
 Compile your program together with the library:
 
 ```bash
-cc main.c -L. -lft -o program
+cc main.c libft.a -o program
 ```
 
 Run your program:

@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 10:51:34 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 16:26:58 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/03 10:03:47 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,22 +15,18 @@
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
 	size_t	i;
-	size_t	j;
+	size_t	little_len;
 
 	if (little[0] == '\0')
 		return ((char *)big);
 	if (len == 0)
 		return (NULL);
+	little_len = ft_strlen(little);
 	i = 0;
-	while (i < len && big[i])
+	while (big[i] && i + little_len <= len)
 	{
-		j = 0;
-		while (i + j < len && big[i + j] == little[j])
-		{
-			if (little[j + 1] == '\0')
-				return ((char *)&big[i]);
-			j++;
-		}
+		if (ft_strncmp(big + i, little, little_len) == 0)
+			return ((char *)&big[i]);
 		i++;
 	}
 	return (NULL);

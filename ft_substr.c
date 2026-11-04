@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 09:17:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 10:40:20 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/04 15:09:53 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,22 +17,17 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	char	*substr;
 	size_t	i;
 	size_t	slen;
-	size_t	remainchr;
 
-	if (s == NULL)
+	if (!s)
 		return (NULL);
 	slen = ft_strlen(s);
-	if (start > slen)
+	if (start >= slen)
 		return (ft_strdup(""));
-	remainchr = slen - start;
-	i = 0;
-	if (remainchr < len)
-		substr = malloc(remainchr + 1);
-	else
-		substr = malloc(len + 1);
+	substr = malloc(len + 1);
 	if (!substr)
 		return (NULL);
-	while (i < len && s[start + i] != '\0')
+	i = 0;
+	while (i < len && s[start + i])
 	{
 		substr[i] = s[start + i];
 		i++;

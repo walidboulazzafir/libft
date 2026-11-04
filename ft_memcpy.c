@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 19:59:43 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/20 15:05:37 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/04 14:45:34 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,8 +18,6 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	unsigned char		*d;
 	const unsigned char	*s;
 
-	if (!dest && !src)
-		return (NULL);
 	i = 0;
 	d = (unsigned char *)dest;
 	s = (const unsigned char *)src;
