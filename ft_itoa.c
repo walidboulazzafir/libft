@@ -12,6 +12,7 @@
 
 #include "libft.h"
 
+
 static int	len_nbr(int n)
 {
 	int		len;
@@ -19,13 +20,11 @@ static int	len_nbr(int n)
 
 	nb = n;
 	len = 0;
-	if (nb < 0)
+	if (nb <= 0)
 	{
-		len += 1;
+		len++;
 		nb *= -1;
 	}
-	if (nb == 0)
-		len += 1;
 	while (nb > 0)
 	{
 		len++;
@@ -34,37 +33,25 @@ static int	len_nbr(int n)
 	return (len);
 }
 
-static char	*zero_itoa(void)
-{
-	char	*number;
-
-	number = malloc(2);
-	if (!number)
-		return (NULL);
-	number[0] = '0';
-	number[1] = '\0';
-	return (number);
-}
-
 char	*ft_itoa(int n)
 {
 	char	*number;
 	long	nb;
-	long	len;
+	int		len;
 
 	nb = n;
-	if (nb == 0)
-		return (zero_itoa());
-	len = len_nbr(nb);
+	len = len_nbr(n);
 	number = malloc(len + 1);
 	if (!number)
 		return (NULL);
+	number[len] = '\0';
 	if (nb < 0)
 	{
-		nb *= -1;
 		number[0] = '-';
+		nb *= -1;
 	}
-	number[len] = '\0';
+	if (nb == 0)
+		number[0] = '0';
 	while (nb > 0)
 	{
 		number[--len] = (nb % 10) + '0';

@@ -10,6 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
+
 #include "libft.h"
 
 static int	issep(char s, char c)
@@ -38,24 +39,25 @@ static int	count_word(const char *s, char c)
 	return (words);
 }
 
-static char	**is_fail(char **newtab, int j)
+static void	free_split(char **newtab)
 {
-	while (j > 0)
+	int	i;
+
+	i = 0;
+	while (newtab[i])
 	{
-		j--;
-		free(newtab[j]);
+		free(newtab[i]);
+		i++;
 	}
 	free(newtab);
-	return (NULL);
 }
 
-static int	fill_words(char **newtab, char const *s, char c, int *count)
+static int	fill_words(char **newtab, char const *s, char c)
 {
 	int	i;
 	int	j;
 	int	start;
 
-	*count = 0;
 	i = 0;
 	j = 0;
 	while (s[i])
@@ -71,7 +73,6 @@ static int	fill_words(char **newtab, char const *s, char c, int *count)
 			if (!newtab[j])
 				return (0);
 			j++;
-			(*count)++;
 		}
 	}
 	newtab[j] = NULL;
@@ -82,16 +83,24 @@ char	**ft_split(char const *s, char c)
 {
 	char	**newtab;
 	int		words;
-	int		allocted;
+	int		i;
 
 	if (!s)
 		return (NULL);
 	words = count_word(s, c);
-	allocted = 0;
 	newtab = malloc((words + 1) * sizeof(char *));
 	if (!newtab)
 		return (NULL);
-	if (!fill_words(newtab, s, c, &allocted))
-		return (is_fail(newtab, allocted));
+	i = 0;
+	while (i <= words)
+	{
+		newtab[i] = NULL;
+		i++;
+	}
+	if (!fill_words(newtab, s, c))
+	{
+		free_split(newtab);
+		return (NULL);
+	}
 	return (newtab);
 }

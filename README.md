@@ -119,9 +119,9 @@ Functions used for integer conversion and writing output.
 - `ft_putendl_fd` – Writes a string followed by a newline to a file descriptor.
 - `ft_putnbr_fd` – Writes an integer to a file descriptor.
 
-### 5. Linked List Functions (Bonus)
+### 5. Linked List Functions 
 
-The bonus part introduces linked lists and dynamic data structures.
+This part introduces linked lists and dynamic data structures.
 
 The library uses a linked list structure called `t_list`, where each node contains a pointer to its content and a pointer to the next node.
 
