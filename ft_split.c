@@ -13,10 +13,6 @@
 
 #include "libft.h"
 
-static int	issep(char s, char c)
-{
-	return (s == c);
-}
 
 static int	count_word(const char *s, char c)
 {
@@ -27,12 +23,12 @@ static int	count_word(const char *s, char c)
 	words = 0;
 	while (s[i])
 	{
-		while (s[i] && issep(s[i], c))
+		while (s[i] && s[i] == c)
 			i++;
 		if (s[i])
 		{
 			words++;
-			while (s[i] && !issep(s[i], c))
+			while (s[i] && s[i] != c)
 				i++;
 		}
 	}
@@ -62,12 +58,12 @@ static int	fill_words(char **newtab, char const *s, char c)
 	j = 0;
 	while (s[i])
 	{
-		while (s[i] && issep(s[i], c))
+		while (s[i] && s[i] == c)
 			i++;
 		if (s[i])
 		{
 			start = i;
-			while (s[i] && !issep(s[i], c))
+			while (s[i] && s[i] != c)
 				i++;
 			newtab[j] = ft_substr(s, start, i - start);
 			if (!newtab[j])
