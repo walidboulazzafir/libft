@@ -4,11 +4,13 @@
 
 ## Description
 
-Libft is a project from the 42 curriculum. The goal is to create a personal C library by reimplementing several standard C library functions, as well as additional utility functions.
+## Description
 
-This project helps develop a deeper understanding of the C programming language, memory management, pointers, strings, data structures, and linked lists.
+Libft is a 42 project where you create your own C library by reimplementing standard C functions and adding useful utility functions.
 
-The library is created from scratch and contains functions that can be reused in future 42 projects.
+This project helps you improve your understanding of C, including pointers, memory management, strings, and linked lists.
+
+The library is built from scratch and can be reused in future 42 projects.
 
 ## Instructions
 
@@ -140,10 +142,9 @@ The library uses a linked list structure called `t_list`, where each node contai
 The following resources were used to understand C programming concepts, memory management, and standard library functions:
 
 - [CS50 Stack Exchange — Memory Overlap in C](https://cs50.stackexchange.com/questions/14615/memory-overlap-in-c) — Understanding overlapping memory regions and memory-copying functions.
-- [C89 Rationale](https://www.open-std.org/Jtc1/sc22/WG14/www/C89Rationale.pdf) — Background information on the design decisions behind the C language standard.
-- [YouTube Tutorial](https://youtu.be/ps_5YNZMagE) — Additional explanations related to C programming.
-- [cppreference — C Library](https://en.cppreference.com/w/c/header) — Reference documentation for C standard library headers and functions.
-- [GNU C Library Manual](https://www.gnu.org/software/libc/manual/) — Documentation about standard library functions and their behavior.
+- [C89 Rationale](https://www.open-std.org/Jtc1/sc22/WG14/www/C89Rationale.pdf) — Understanding the design decisions behind the C language standard.
+- [YouTube Tutorial](https://youtu.be/ps_5YNZMagE) — Additional explanations about C programming.
+- [Linux man-pages](https://man7.org/linux/man-pages/) — Documentation for C functions and system calls, accessed through the `man` command.
 
 ### AI Usage
 
@@ -156,5 +157,3 @@ They were used for:
 - Reviewing code and suggesting improvements.
 - Understanding memory leaks and invalid memory access.
 - Learning debugging and testing techniques.
-
-AI was used as a support tool for learning and debugging. The implementation was developed and tested by the student.

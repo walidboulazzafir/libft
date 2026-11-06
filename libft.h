@@ -6,14 +6,13 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 19:39:57 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/11/02 11:28:21 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/06 10:33:33 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
 
-# include <stddef.h>
 # include <stdlib.h>
 # include <unistd.h>
 

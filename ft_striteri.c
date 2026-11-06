@@ -6,11 +6,9 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 08:46:53 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/11/04 15:32:01 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/06 10:37:45 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {

@@ -6,12 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 18:11:13 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/11/03 09:53:48 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/06 10:20:51 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
 
 static int	len_nbr(int n)
 {

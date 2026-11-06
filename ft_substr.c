@@ -6,7 +6,7 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/17 09:17:39 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/11/04 15:09:53 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/06 09:21:32 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	if (start >= slen)
 		return (ft_strdup(""));
 	if (len > slen - start)
-    	len = slen - start;
+		len = slen - start;
 	substr = malloc(len + 1);
 	if (!substr)
 		return (NULL);

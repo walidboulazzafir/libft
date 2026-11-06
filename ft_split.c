@@ -6,13 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 14:28:52 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/10/31 11:11:07 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/06 10:20:29 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-
 #include "libft.h"
-
 
 static int	count_word(const char *s, char c)
 {
