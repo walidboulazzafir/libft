@@ -6,7 +6,7 @@
 #    By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/27 12:26:01 by wboulazz          #+#    #+#              #
-#    Updated: 2026/11/04 14:50:17 by wboulazz         ###   ########.fr        #
+#    Updated: 2026/11/06 12:18:21 by wboulazz         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -27,6 +27,8 @@ SRCS = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c \
 
 OBJS = $(SRCS:.c=.o)
 
+%.o:%.c libft.h
+	cc $(CFLAGS) -c $< -o $@
 
 all: $(NAME)
 

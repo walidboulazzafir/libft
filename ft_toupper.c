@@ -6,9 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 18:02:57 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/11/06 10:38:08 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/06 16:54:55 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_toupper(int c)
 {

@@ -6,9 +6,11 @@
 /*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/12 12:24:47 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/11/06 10:37:07 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/06 16:54:21 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isdigit(int c)
 {
