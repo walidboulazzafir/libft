@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_split.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: wboulazz <wboulazz@student.42.fr>          +#+  +:+       +#+        */
+/*   By: wboulazz <wboulazz@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 14:28:52 by wboulazz          #+#    #+#             */
-/*   Updated: 2026/11/06 10:20:29 by wboulazz         ###   ########.fr       */
+/*   Updated: 2026/11/08 11:18:50 by wboulazz         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -77,20 +77,13 @@ char	**ft_split(char const *s, char c)
 {
 	char	**newtab;
 	int		words;
-	int		i;
-
 	if (!s)
 		return (NULL);
 	words = count_word(s, c);
 	newtab = malloc((words + 1) * sizeof(char *));
 	if (!newtab)
 		return (NULL);
-	i = 0;
-	while (i <= words)
-	{
-		newtab[i] = NULL;
-		i++;
-	}
+	
 	if (!fill_words(newtab, s, c))
 	{
 		free_split(newtab);

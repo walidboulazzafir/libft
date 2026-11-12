@@ -4,8 +4,6 @@
 
 ## Description
 
-## Description
-
 Libft is a 42 project where you create your own C library by reimplementing standard C functions and adding useful utility functions.
 
 This project helps you improve your understanding of C, including pointers, memory management, strings, and linked lists.
